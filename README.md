@@ -1,8 +1,8 @@
-# Project Resurrection
+# Mountain Goat Mountain Revived
 
 Mountain Goat Mountain 1.4.6 runs again on my Samsung Galaxy F54 5G. This repository contains the local build and verification tools I used to restore it. The compatibility change raises the app’s target API from 23 to 24 and leaves the original 32-bit Unity runtime and game data in place.
 
-**30 Days of Curiosity, Day 17/30**
+**Project Resurrection · 30 Days of Curiosity, Day 17/30**
 
 Siddharth Sharma
 
